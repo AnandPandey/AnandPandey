@@ -33,10 +33,10 @@ Click a card to open the live site.
 
 **Newest repositories**
 
+- [fintrack-desktop](https://github.com/AnandPandey/fintrack-desktop)
 - [pocket-projects](https://github.com/AnandPandey/pocket-projects)
 - [biomedical-qa-rag](https://github.com/AnandPandey/biomedical-qa-rag): Reducing hallucinations in biomedical question answering using PubMedQA, fine-tuned biomedical transformers, closed-book LLMs, and retrieval-augmented generation (RAG).
 - [myers-diff-algorithm](https://github.com/AnandPandey/myers-diff-algorithm)
-- [Nexus-Custom-Search-Engine](https://github.com/AnandPandey/Nexus-Custom-Search-Engine)
 
 <!--auto:end-->
 
