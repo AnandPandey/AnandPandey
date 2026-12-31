@@ -1,18 +1,22 @@
 name: Refresh profile cards
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
 permissions:
   contents: write
+  actions: write
+concurrency:
+  group: profile
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/build.py
+      - run: python3 scripts/extra.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish the cards to the output branch
@@ -24,3 +28,14 @@ jobs:
           git add .
           git commit -qm "Refresh profile cards"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
+      - name: Update the project list in the README when it changes
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Update project list" README.md
+          git push -q
+      - name: Keep the schedule switched on
+        run: gh workflow enable profile.yml -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
