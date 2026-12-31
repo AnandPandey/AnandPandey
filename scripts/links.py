@@ -54,6 +54,15 @@ def stars():
         out.append("")
     with open("STARS.md", "w", encoding="utf-8") as f:
         f.write("\n".join(out))
+    starred = [r["name"] for r in nodes if r["stargazerCount"]]
+    return f"{ME}/{starred[0]}/stargazers" if len(starred) == 1 else TILES[3][3]
+
+def point(link):
+    """Send the stars tile straight to the list of accounts."""
+    old = open("README.md", encoding="utf-8").read()
+    new = re.sub(r'<a href="[^"]*"><img src="([^"]*tile-stars\.svg)"', lambda m: f'<a href="{link}"><img src="{m.group(1)}"', old)
+    with open("README.md", "w", encoding="utf-8") as f:
+        f.write(new)
 
 def readme():
     old = open("README.md", encoding="utf-8").read()
@@ -66,4 +75,4 @@ def readme():
         f.write(new)
 
 if __name__ == "__main__":
-    cards(); stars(); readme()
+    cards(); link = stars(); readme(); point(link)
