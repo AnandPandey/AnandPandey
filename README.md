@@ -53,7 +53,7 @@ Click a card to open the live site.
 <a href="https://github.com/AnandPandey?tab=overview"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/tile-contributions.svg" width="24%" alt="contributions, 12 months"></a>
 <a href="https://github.com/search?q=author%3AAnandPandey+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/tile-prs.svg" width="24%" alt="public pull requests merged"></a>
 <a href="https://github.com/AnandPandey?tab=repositories&type=source"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/tile-repos.svg" width="24%" alt="public repositories"></a>
-<a href="https://github.com/AnandPandey/AnandPandey/blob/main/STARS.md"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/tile-stars.svg" width="24%" alt="stars earned"></a>
+<a href="https://github.com/AnandPandey/pocket-projects/stargazers"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/tile-stars.svg" width="24%" alt="stars earned"></a>
 </p>
 <p align="center"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/languages.svg" width="100%" alt="Languages I use"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/streak.svg" width="100%" alt="Contribution streaks"></p>
