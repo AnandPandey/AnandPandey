@@ -11,7 +11,7 @@ TILES = [("contributions", "contributions, 12 months", CYAN, ME + "?tab=overview
          ("repos", "public repositories", AMBER, ME + "?tab=repositories&type=source"),
          ("stars", "stars earned", PINK, ME + "/AnandPandey/blob/main/STARS.md")]
 QUERY = """query($u:String!){user(login:$u){repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false){
- nodes{name stargazerCount stargazers(first:100){nodes{login url}}}}}}"""
+ nodes{name stargazerCount}}}}"""
 
 def cards():
     svg = open(f"{build.OUT}/stats.svg", encoding="utf-8").read()
@@ -25,6 +25,15 @@ def cards():
     bars = svg[svg.index("<g class='g'>"):svg.rindex("</svg>")]
     save("languages", 900, 82, f"<g transform='translate(0,-90)'>{bars}</g>",
          ".g{transform-origin:40px 0;animation:g 1.4s ease-out}@keyframes g{from{transform:scaleX(0)}}")
+
+def who(repo):
+    """Public list of accounts. The workflow token may not read it, so ask without one."""
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{build.USER}/{repo}/stargazers?per_page=100", headers={"User-Agent": build.USER})
+        return [{"login": p["login"], "url": p["html_url"]} for p in json.load(urllib.request.urlopen(req, timeout=30))]
+    except Exception as error:
+        print("Could not list stargazers of", repo, error)
+        return []
 
 def stars():
     req = urllib.request.Request("https://api.github.com/graphql",
@@ -40,8 +49,8 @@ def stars():
             continue
         repo = f"{ME}/{r['name']}"
         out += [f"## [{r['name']}]({repo}) — ★ {r['stargazerCount']}", ""]
-        people = (r.get("stargazers") or {}).get("nodes") or []
-        out += [f"- [@{p['login']}]({p['url']})" for p in people if p] or [f"- [See the accounts]({repo}/stargazers)"]
+        people = who(r["name"])
+        out += [f"- [@{p['login']}]({p['url']})" for p in people] or [f"- [See the accounts]({repo}/stargazers)"]
         out.append("")
     with open("STARS.md", "w", encoding="utf-8") as f:
         f.write("\n".join(out))
