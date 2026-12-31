@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/extra.py
+      - run: python3 scripts/extra.py && python3 scripts/links.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish the cards to the output branch
@@ -30,10 +30,11 @@ jobs:
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
       - name: Update the project list in the README when it changes
         run: |
-          git diff --quiet README.md && exit 0
+          git add README.md STARS.md
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -qm "Update project list" README.md
+          git commit -qm "Update project list and stargazers"
           git push -q
       - name: Keep the schedule switched on
         run: gh workflow enable profile.yml -R ${{ github.repository }}
