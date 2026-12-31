@@ -109,7 +109,7 @@ def pulse(user):
     weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"][-53:]
     peak = max((d["contributionCount"] for w in weeks for d in w["contributionDays"]), default=0) or 1
     css = ".d{animation:p 5s ease-in-out infinite}@keyframes p{0%,14%,100%{opacity:1}7%{opacity:.25}}"
-    b = text(28, 34, "A year of commits", 16, TEXT, 700)
+    b = text(28, 34, "A year of contributions", 16, TEXT, 700)
     for i, w in enumerate(weeks):
         for j, day in enumerate(w["contributionDays"]):
             n = day["contributionCount"]
