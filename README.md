@@ -15,18 +15,30 @@ I'm a B.Tech CS student at **Sitare University** and **SRMU** on a 100% Sitare F
 - 30 pull requests in the 24 Pull Requests challenge, and part of ESSoC
 - About 400 LeetCode problems solved, plus Blind 75 and NeetCode 150
 
+<!--auto:start-->
 ### Projects
 
-| Project | What it does | Built with | Links |
-|---|---|---|---|
-| **POSH Learn** | AI-assisted POSH training and compliance for organizations in India | AI assistant, English, Hindi, Hinglish | [Live](https://app.poshlearn.in/) |
-| **CodeForge** | Solve, write and run code in multiple languages | Next.js, TypeScript, PostgreSQL, Judge0, Docker | [Live](https://codeforge-coding.vercel.app/) · [Code](https://github.com/AnandPandey/CodeForge) |
-| **MergeReady** | Shows what open pull requests are still missing | Java, Spring Boot, GitHub API | [Live](https://mergeready.onrender.com/) · [Code](https://github.com/AnandPandey/mergeready) |
-| **Weather Insights** | Real-time weather, predictions and air quality | Flask, OpenWeatherMap, Chart.js | [Live](https://weather-insights-cpsm.onrender.com/) · [Code](https://github.com/AnandPandey/Weather-Insights) |
-| **FinTrack** | Expense tracking with charts and reports | Flask, PostgreSQL, Chart.js | [Live](https://fin-track-dyb4.onrender.com/) · [Code](https://github.com/AnandPandey/Fin--Track) |
-| **CalcInterpreter** | Lexing, parsing and evaluating expressions | Java | [Live](https://calc-interpreter.onrender.com/) · [Code](https://github.com/AnandPandey/Calc-Interpreter) |
+Click a card to open the live site.
 
-<p align="center"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/status.svg" width="100%" alt="Live status of my project sites"></p>
+<p align="center">
+<a href="https://app.poshlearn.in/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-posh-learn.svg" width="49%" alt="POSH Learn: AI-assisted POSH training and compliance for organizations in India"></a>
+<a href="https://codeforge-coding.vercel.app/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-codeforge.svg" width="49%" alt="CodeForge: Solve, write and run code in multiple languages"></a>
+<a href="https://mergeready.onrender.com/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-mergeready.svg" width="49%" alt="MergeReady: Shows what open pull requests are still missing"></a>
+<a href="https://weather-insights-cpsm.onrender.com/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-weather-insights.svg" width="49%" alt="Weather Insights: Real-time weather, predictions and air quality"></a>
+<a href="https://fin-track-dyb4.onrender.com/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-fintrack.svg" width="49%" alt="FinTrack: Expense tracking with charts and reports"></a>
+<a href="https://calc-interpreter.onrender.com/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-calcinterpreter.svg" width="49%" alt="CalcInterpreter: Lexing, parsing and evaluating expressions"></a>
+</p>
+
+**Source code:** [CodeForge](https://github.com/AnandPandey/CodeForge) · [MergeReady](https://github.com/AnandPandey/mergeready) · [Weather Insights](https://github.com/AnandPandey/Weather-Insights) · [FinTrack](https://github.com/AnandPandey/Fin--Track) · [CalcInterpreter](https://github.com/AnandPandey/Calc-Interpreter)
+
+**Newest repositories**
+
+- [pocket-projects](https://github.com/AnandPandey/pocket-projects)
+- [biomedical-qa-rag](https://github.com/AnandPandey/biomedical-qa-rag): Reducing hallucinations in biomedical question answering using PubMedQA, fine-tuned biomedical transformers, closed-book LLMs, and retrieval-augmented generation (RAG).
+- [myers-diff-algorithm](https://github.com/AnandPandey/myers-diff-algorithm)
+- [Nexus-Custom-Search-Engine](https://github.com/AnandPandey/Nexus-Custom-Search-Engine)
+
+<!--auto:end-->
 
 ### Tech stack
 
@@ -38,7 +50,8 @@ I'm a B.Tech CS student at **Sitare University** and **SRMU** on a 100% Sitare F
 ### Live from GitHub
 
 <p align="center"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/stats.svg" width="100%" alt="Contributions, merged pull requests, repositories and languages"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/streak.svg" width="100%" alt="Contribution streaks"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/pulse.svg" width="100%" alt="Contribution calendar for the past year"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/activity.svg" width="100%" alt="Repositories I pushed to most recently"></p>
 
-<p align="center"><sub>These cards redraw themselves about every six hours with GitHub Actions.</sub></p>
+<p align="center"><sub>These cards redraw themselves every hour with GitHub Actions.</sub></p>
