@@ -27,9 +27,10 @@ Click a card to open the live site.
 <a href="https://weather-insights-cpsm.onrender.com/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-weather-insights.svg" width="49%" alt="Weather Insights: Real-time weather, predictions and air quality"></a>
 <a href="https://fin-track-dyb4.onrender.com/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-fintrack.svg" width="49%" alt="FinTrack: Expense tracking with charts and reports"></a>
 <a href="https://calc-interpreter.onrender.com/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-calcinterpreter.svg" width="49%" alt="CalcInterpreter: Lexing, parsing and evaluating expressions"></a>
+<a href="https://nexus-search-vl6s.onrender.com/"><img src="https://raw.githubusercontent.com/AnandPandey/AnandPandey/output/p-nexus.svg" width="49%" alt="Nexus: Search engine built from scratch: crawler, index, ranking and search by meaning"></a>
 </p>
 
-**Source code:** [CodeForge](https://github.com/AnandPandey/CodeForge) · [MergeReady](https://github.com/AnandPandey/mergeready) · [Weather Insights](https://github.com/AnandPandey/Weather-Insights) · [FinTrack](https://github.com/AnandPandey/Fin--Track) · [CalcInterpreter](https://github.com/AnandPandey/Calc-Interpreter)
+**Source code:** [CodeForge](https://github.com/AnandPandey/CodeForge) · [MergeReady](https://github.com/AnandPandey/mergeready) · [Weather Insights](https://github.com/AnandPandey/Weather-Insights) · [FinTrack](https://github.com/AnandPandey/Fin--Track) · [CalcInterpreter](https://github.com/AnandPandey/Calc-Interpreter) · [Nexus](https://github.com/AnandPandey/Nexus-Custom-Search-Engine)
 
 **Newest repositories**
 
