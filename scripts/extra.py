@@ -14,7 +14,8 @@ FEATURED = [
     ("MergeReady", "mergeready", "https://mergeready.onrender.com/", "Shows what open pull requests are still missing"),
     ("Weather Insights", "Weather-Insights", "https://weather-insights-cpsm.onrender.com/", "Real-time weather, predictions and air quality"),
     ("FinTrack", "Fin--Track", "https://fin-track-dyb4.onrender.com/", "Expense tracking with charts and reports"),
-    ("CalcInterpreter", "Calc-Interpreter", "https://calc-interpreter.onrender.com/", "Lexing, parsing and evaluating expressions")]
+    ("CalcInterpreter", "Calc-Interpreter", "https://calc-interpreter.onrender.com/", "Lexing, parsing and evaluating expressions"),
+    ("Nexus", "Nexus-Custom-Search-Engine", "https://nexus-search-vl6s.onrender.com/", "Search engine built from scratch: crawler, index, ranking and search by meaning")]
 
 QUERY = """query($u:String!){user(login:$u){repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false,orderBy:{field:CREATED_AT,direction:DESC}){
  nodes{name description homepageUrl pushedAt stargazerCount primaryLanguage{name color} repositoryTopics(first:10){nodes{topic{name}}}}}}}"""
